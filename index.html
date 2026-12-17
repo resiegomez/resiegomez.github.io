@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resie Gomez site option B</title>
+<meta name="claude:search" content="A dramatic dark one-page portfolio website for a freelance virtual assistant offering admin support, customer service and data entry. Visitors browse services in a bento grid, a skills chart, career highlights, training and contact details. Deep moss green background with sage and apricot glows, a circular portrait with floating task cards and gentle motion. Also called a freelancer homepage, VA portfolio or personal landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#121a0f;--bg2:#1b2716;--ink:#f5f6ee;--soft:#b6c2a6;--sage:#a9c27a;--line:rgba(255,255,255,.1);--glass:rgba(255,255,255,.045);--peach:#f7c49c;--coral:#e8784f;--grad:linear-gradient(135deg,#fbe0c6,#f2a878 55%,#e07448)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Plus Jakarta Sans",system-ui,sans-serif;line-height:1.04;margin:0;letter-spacing:-.025em}
+h2{font-size:clamp(32px,4.4vw,52px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 14px;max-width:64ch}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--peach);outline-offset:3px;border-radius:8px}
+.band{position:relative;padding-block:clamp(56px,8vw,120px);padding-inline:max(5vw,16px)}
+.wrap{position:relative;max-width:1180px;margin:0 auto;z-index:1}
+.kick{display:inline-block;color:var(--sage);font-weight:600;margin-bottom:12px}
+.glow{position:absolute;border-radius:50%;pointer-events:none;z-index:0}
+header{position:sticky;top:0;z-index:9;background:rgba(18,26,15,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;flex-wrap:wrap}
+.logo{font:800 20px "Plus Jakarta Sans",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:34px;height:34px;border-radius:11px;background:var(--grad);display:grid;place-items:center;font-style:normal;font-size:14px;color:#3a1407}
+nav{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+nav a{text-decoration:none;padding:10px 12px;font-size:15px;color:var(--soft)}
+nav a:hover{color:#fff}
+nav a.cta{background:var(--grad);color:#2a0f05;font-weight:700;padding:10px 20px;border-radius:999px}
+@media(max-width:660px){nav a:not(.cta){display:none}}
+.hero{overflow:hidden;padding-top:clamp(40px,6vw,90px)}
+.hero .g1{width:720px;height:720px;right:-220px;top:-200px;background:radial-gradient(circle,rgba(255,138,92,.42),rgba(255,138,92,0) 65%)}
+.hero .g2{width:560px;height:560px;left:-260px;bottom:-280px;background:radial-gradient(circle,rgba(150,185,90,.38),rgba(150,185,90,0) 65%)}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 60% 30%,#000 10%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 60% 30%,#000 10%,transparent 70%);opacity:.6}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:880px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border:1px solid var(--line);background:var(--glass);border-radius:999px;font-size:14px;color:var(--soft);margin-bottom:24px}
+.pill b{width:9px;height:9px;border-radius:50%;background:var(--sage);box-shadow:0 0 0 4px rgba(169,194,122,.22);flex:none}
+.hero h1{font-size:clamp(42px,6.4vw,76px);font-weight:800;margin-bottom:24px}
+.hero p.lead{font-size:19px;color:var(--soft)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--grad);color:#2a0f05;box-shadow:0 12px 40px -10px rgba(255,106,61,.7)}
+.btn.s{border:1px solid rgba(255,255,255,.22);background:var(--glass)}
+.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px}
+.proof div{border:1px solid var(--line);background:var(--glass);border-radius:18px;padding:16px 18px}
+.proof b{display:block;font:800 clamp(22px,3vw,32px)/1 "Plus Jakarta Sans",sans-serif;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:4px}
+.proof span{font-size:14px;color:var(--soft)}
+.art{position:relative;aspect-ratio:1/1.02;max-width:520px;width:100%;justify-self:center}
+.orb{position:absolute;inset:6%;border-radius:47% 53% 44% 56%/52% 46% 54% 48%;background:radial-gradient(circle at 32% 28%,#ffe2cf,#ffa577 45%,#f0582f 80%);box-shadow:0 40px 120px -20px rgba(255,106,61,.55),inset -30px -40px 80px rgba(120,30,10,.35)}
+.ring{position:absolute;inset:0;border-radius:50%;border:1px dashed rgba(255,180,138,.35)}
+.me{position:absolute;inset:16%;width:68%;height:68%;border-radius:50%;object-fit:cover;object-position:50% 20%;border:6px solid rgba(255,255,255,.9);box-shadow:0 24px 60px -16px rgba(0,0,0,.6)}
+.tcard{position:absolute;display:flex;gap:14px;align-items:center;padding:14px 18px;border-radius:18px;background:rgba(24,35,19,.9);border:1px solid rgba(255,255,255,.14);box-shadow:0 20px 50px -18px rgba(0,0,0,.7);white-space:nowrap;animation:float 6s ease-in-out infinite}
+.tcard i{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--grad);flex:none}
+.tcard i svg{width:20px;height:20px}
+.tcard b{display:block;font-size:15px}
+.tcard span{font-size:13px;color:var(--soft)}
+.c1{top:6%;left:-4%}
+.c2{top:42%;right:-6%;animation-delay:-2s}
+.c3{bottom:6%;left:4%;animation-delay:-4s}
+@media(max-width:560px){.tcard{padding:10px 12px}.c1{left:0}.c2{right:0}}
+@keyframes float{50%{transform:translateY(-12px)}}
+.mq{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:18px 0}
+.mq div{display:flex;gap:44px;width:max-content;animation:mq 38s linear infinite;font:700 20px "Plus Jakarta Sans",sans-serif;color:#dfe6cf}
+.mq span{display:flex;align-items:center;gap:44px}
+.mq span::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--sage)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.head p{color:var(--soft);margin:0}
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.tile{position:relative;overflow:hidden;border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border-radius:26px;padding:30px;transition:transform .25s,border-color .25s}
+.tile:hover{transform:translateY(-4px);border-color:rgba(255,180,138,.45)}
+.tile.a{grid-column:span 3;grid-row:span 2}
+.tile.b,.tile.c{grid-column:span 3}
+.tile.d{grid-column:span 6;display:flex;gap:24px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+@media(max-width:860px){.tile.a,.tile.b,.tile.c,.tile.d{grid-column:span 6}}
+.tile .ic{width:54px;height:54px;border-radius:16px;background:var(--grad);display:grid;place-items:center;margin-bottom:22px;box-shadow:0 10px 30px -8px rgba(255,106,61,.6)}
+.tile .ic svg{width:26px;height:26px}
+.tile p{color:var(--soft);margin:10px 0 16px}
+.tile.a h3{font-size:clamp(24px,2.6vw,32px)}
+.chips{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:14px;border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:999px;padding:6px 13px;color:#dfe6cf}
+.tile.a::after{content:"";position:absolute;width:340px;height:340px;right:-120px;bottom:-140px;border-radius:50%;background:radial-gradient(circle,rgba(255,138,92,.35),transparent 65%)}
+.tile.d a{font-weight:700;color:var(--peach)}
+.exp{background:var(--bg2);overflow:hidden}
+.exp .g3{width:600px;height:600px;left:50%;top:-300px;transform:translateX(-50%);background:radial-gradient(circle,rgba(255,138,92,.18),transparent 65%)}
+.bars{display:grid;gap:18px;margin:10px 0 46px;padding:28px;border:1px solid var(--line);border-radius:26px;background:var(--glass)}
+.bar{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) 84px;gap:16px;align-items:center}
+@media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr) 84px}.bar i{grid-column:1/-1;order:3}}
+.bar i{height:12px;border-radius:6px;background:rgba(255,255,255,.08);display:block;overflow:hidden}
+.bar i b{display:block;height:100%;border-radius:6px;background:var(--grad);transform-origin:left;animation:grow 1.4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes grow{from{transform:scaleX(0)}}
+.bar em{font-style:normal;font-weight:700;text-align:right;color:var(--peach)}
+.jobs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:900px){.jobs{grid-template-columns:minmax(0,1fr)}}
+.job{border:1px solid var(--line);border-radius:26px;padding:30px;background:var(--bg);display:flex;flex-direction:column}
+.job .len{font:800 44px/1.05 "Plus Jakarta Sans",sans-serif;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.job h3{margin:14px 0 10px}
+.job p{color:var(--soft);font-size:15px}
+.job ul{margin:6px 0 0;padding-left:18px;font-size:15px;color:#dfe6cf}
+.job li::marker{color:var(--sage)}
+.star{display:flex;gap:16px;align-items:center;margin-top:22px;padding:22px 26px;border-radius:22px;background:var(--grad);color:#2a0f05}
+.star svg{width:44px;height:44px;flex:none}
+.star b{display:block;font:800 20px "Plus Jakarta Sans",sans-serif}
+.about .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:center}
+@media(max-width:880px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+.frame{position:relative;max-width:340px;width:100%;aspect-ratio:3/4.4;justify-self:center;border-radius:30px;background:radial-gradient(circle at 35% 25%,#ffe2cf,#ffa577 50%,#e04e28);display:grid;place-items:center;box-shadow:0 40px 100px -30px rgba(255,106,61,.6)}
+.frame::before{content:"";position:absolute;inset:-14px;border-radius:38px;border:1px solid rgba(255,180,138,.35)}
+.frame img{position:absolute;inset:12px;width:calc(100% - 24px);height:calc(100% - 24px);border-radius:22px;object-fit:cover;object-position:50% 0}
+.about p{color:var(--soft);font-size:17px}
+.about h2{margin-bottom:20px}
+.vals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+@media(max-width:520px){.vals{grid-template-columns:minmax(0,1fr)}}
+.vals div{border:1px solid var(--line);background:var(--glass);border-radius:16px;padding:14px 16px}
+.vals b{display:block;font-family:"Plus Jakarta Sans",sans-serif}
+.vals span{font-size:14px;color:var(--soft)}
+blockquote{margin:24px 0 0;font-style:italic;color:#97a588}
+.tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:900px){.tr{grid-template-columns:minmax(0,1fr)}}
+.tr div{border:1px solid var(--line);border-radius:24px;padding:28px;background:var(--glass)}
+.tr .k{font-size:13px;font-weight:600;color:var(--peach);margin-bottom:8px}
+.tr h3{font-size:18px;margin-bottom:12px}
+.tr ul{margin:0;padding-left:18px;color:var(--soft);font-size:15px}
+.contact{overflow:hidden;text-align:center}
+.contact .g4{width:900px;height:900px;left:50%;top:50%;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(255,106,61,.35),transparent 60%)}
+.contact .box{border:1px solid rgba(255,180,138,.3);border-radius:36px;padding:clamp(36px,6vw,80px) clamp(20px,4vw,60px);background:rgba(18,26,15,.6)}
+.contact h2{font-size:clamp(36px,5.6vw,68px);max-width:15ch;margin:0 auto 18px}
+.contact p{margin:0 auto 32px;color:var(--soft);font-size:18px}
+.cl{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px}
+.cl a,.cl div{display:flex;flex-direction:column;align-items:flex-start;text-align:left;border:1px solid var(--line);background:var(--glass);border-radius:16px;padding:14px 20px;text-decoration:none;min-height:44px}
+.cl a:hover{border-color:rgba(255,180,138,.5)}
+.cl small{color:var(--soft);font-size:13px}
+.cl strong{font-size:17px;overflow-wrap:anywhere}
+footer{padding:24px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="logo" href="#top"><i>RG</i>Resie Gomez</a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#training">Training</a><a class="cta" href="#contact">Let's talk</a></nav>
+</div></header>
+
+<section class="hero band" id="top">
+  <div class="grid-bg"></div><div class="glow g1"></div><div class="glow g2"></div>
+  <div class="wrap">
+    <div>
+      <div class="pill"><b></b>Freelance virtual assistant · available for new clients</div>
+      <h1>Your calm, capable right hand for everyday operations.</h1>
+      <p class="lead">Admin support, customer service and data entry for teams and business owners who want things done accurately, on time and with a friendly touch.</p>
+      <div class="btns"><a class="btn p" href="#contact">Work with me →</a><a class="btn s" href="#services">What I do</a></div>
+      <div class="proof">
+        <div><b>4 yrs</b><span>Customer support</span></div>
+        <div><b>2+ yrs</b><span>Admin and purchasing</span></div>
+        <div><b>1 yr 8 mo</b><span>Data entry</span></div>
+      </div>
+    </div>
+    <div class="art" role="img" aria-label="Peach brand shape with floating task cards: inbox cleared, ticket resolved and records updated">
+      <div class="ring"></div><div class="orb"></div><img class="me" src="resie.jpg" alt="Resie Gomez">
+      <div class="tcard c1"><i><svg viewBox="0 0 20 20"><path d="M4 10l4 4 8-9" stroke="#2a0f05" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></i><div><b>Inbox cleared</b><span>Follow-ups scheduled</span></div></div>
+      <div class="tcard c2"><i><svg viewBox="0 0 20 20"><path d="M3 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H8l-4 4v-4a2 2 0 0 1-1-2Z" fill="#2a0f05"/></svg></i><div><b>Ticket resolved</b><span>Customer happy</span></div></div>
+      <div class="tcard c3"><i><svg viewBox="0 0 20 20"><path d="M4 5h12M4 10h12M4 15h7" stroke="#2a0f05" stroke-width="2.4" stroke-linecap="round"/></svg></i><div><b>Records updated</b><span>Checked and error-free</span></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="mq" aria-hidden="true"><div>
+  <span>Inbox management</span><span>Customer support</span><span>Data entry</span><span>Vendor coordination</span><span>Ticket handling</span><span>Excel</span><span>Live chat</span><span>Scheduling</span>
+  <span>Inbox management</span><span>Customer support</span><span>Data entry</span><span>Vendor coordination</span><span>Ticket handling</span><span>Excel</span><span>Live chat</span><span>Scheduling</span>
+</div></div>
+
+<section class="band" id="services"><div class="wrap">
+  <div class="head"><div><span class="kick">Services</span><h2>Support that keeps your business running</h2></div><p>Hourly or by project. Fully remote.</p></div>
+  <div class="bento">
+    <div class="tile a">
+      <div class="ic"><svg viewBox="0 0 26 26"><path d="M3 7a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H10l-5 5v-5a4 4 0 0 1-2-4Z" fill="#2a0f05"/></svg></div>
+      <h3>Customer service</h3>
+      <p>Four years on a busy B2B and technical service desk. I handle phone, email and live chat with empathy, troubleshoot issues, manage tickets end to end and keep customers confident from first message to resolution.</p>
+      <div class="chips"><span>Live chat</span><span>Email and phone</span><span>Ticketing</span><span>Troubleshooting</span><span>Escalations</span><span>Client care</span></div>
+    </div>
+    <div class="tile b">
+      <div class="ic"><svg viewBox="0 0 26 26"><rect x="2" y="5" width="22" height="16" rx="3" fill="#2a0f05"/><path d="M5 9l8 5 8-5" fill="none" stroke="#ffb48a" stroke-width="2.2" stroke-linecap="round"/></svg></div>
+      <h3>Administrative assistance</h3>
+      <p>Inbox and calendar management, purchasing, vendor coordination, documents and follow-ups.</p>
+      <div class="chips"><span>Email</span><span>Procurement</span><span>Scheduling</span></div>
+    </div>
+    <div class="tile c">
+      <div class="ic"><svg viewBox="0 0 26 26"><rect x="3" y="3" width="20" height="20" rx="3" fill="#2a0f05"/><path d="M3 10h20M3 16h20M10 3v20" stroke="#ffb48a" stroke-width="1.8"/></svg></div>
+      <h3>Data entry</h3>
+      <p>Fast, accurate input and clean-up across databases, systems and spreadsheets, with data kept secure.</p>
+      <div class="chips"><span>Excel</span><span>Databases</span><span>Accuracy</span></div>
+    </div>
+    <div class="tile d">
+      <div><h3>Also: graphic design and video basics</h3><p style="margin:6px 0 0">Entry-level design and editing for social posts, simple layouts and short clips.</p></div>
+      <a href="https://docs.google.com/presentation/d/1QeaaaWE1VlMZJQYS9usPOWrT04nvcq5LdXDCGomwAgE/present">View sample designs →</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="exp band" id="experience">
+  <div class="glow g3"></div>
+  <div class="wrap">
+    <span class="kick">Experience</span>
+    <h2 style="margin-bottom:30px">Proven in fast-paced, high-volume roles</h2>
+    <div class="bars" aria-label="Years of experience by skill">
+      <div class="bar"><span>Customer support</span><i><b style="width:100%"></b></i><em>4 yrs</em></div>
+      <div class="bar"><span>Admin and purchasing</span><i><b style="width:50%"></b></i><em>2+ yrs</em></div>
+      <div class="bar"><span>Data entry</span><i><b style="width:42%"></b></i><em>1 yr 8 mo</em></div>
+    </div>
+    <div class="jobs">
+      <div class="job"><div class="len">4 yrs</div><h3>Service desk analyst</h3><p>Supported clients in high-volume B2B and technical environments by phone, email and live chat, tracking every issue to resolution.</p><ul><li>Technical troubleshooting</li><li>Ticket management and documentation</li><li>Escalations and process improvement</li></ul></div>
+      <div class="job"><div class="len">2+ yrs</div><h3>Admin assistant and purchasing officer</h3><p>Managed operations, procurement and professional email communications, keeping workflows organised and deadlines met.</p><ul><li>Inbox prioritisation and follow-ups</li><li>Vendor and supplier coordination</li><li>Records and inventory accuracy</li></ul></div>
+      <div class="job"><div class="len">1 yr 8 mo</div><h3>Data entry specialist</h3><p>Input, updated and managed information across multiple databases and systems with speed, accuracy and data security.</p><ul><li>Accurate, on-deadline input</li><li>Database and record updates</li><li>Secure data handling</li></ul></div>
+    </div>
+    <div class="star">
+      <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 3l5.6 11.8 12.9 1.6-9.5 8.9 2.5 12.8L22 31.8 10.5 38.1l2.5-12.8-9.5-8.9 12.9-1.6Z" fill="#2a0f05"/></svg>
+      <div><b>Top Customer Success Engineer</b>Consistently recognised by my team for service excellence.</div>
+    </div>
+  </div>
+</section>
+
+<section class="about band" id="about"><div class="wrap">
+  <div class="frame"><img src="resie2.jpg" alt="Full-length portrait of Resie Gomez"></div>
+  <div>
+    <span class="kick">About me</span>
+    <h2>Hi, I'm Resie.</h2>
+    <p>I'm a dedicated, detail-oriented assistant who enjoys helping businesses run efficiently, whether that's managing inboxes, answering customers with empathy, or keeping documentation precise. I believe the small tasks, done with care, make a big difference.</p>
+    <p>I'm optimistic, quick to learn new tools and always growing my skills. Clients can expect reliability, clear communication and a positive, solutions-focused attitude.</p>
+    <div class="vals">
+      <div><b>Organised</b><span>Tasks, records and inboxes in order</span></div>
+      <div><b>Responsive</b><span>Clear, timely updates</span></div>
+      <div><b>Adaptable</b><span>New systems, shifting priorities</span></div>
+      <div><b>Trustworthy</b><span>Careful with confidential data</span></div>
+    </div>
+    <blockquote>"Let your light shine before others, that they may see your good deeds." Matthew 5:16</blockquote>
+  </div>
+</div></section>
+
+<section class="band" id="training" style="padding-top:0"><div class="wrap">
+  <div class="head"><div><span class="kick">Training</span><h2>Continuous learning</h2></div><p>LinkedIn Learning. Certificates available on request.</p></div>
+  <div class="tr">
+    <div><div class="k">Learning path</div><h3>Advance Your Career as an Administrative Professional</h3><ul><li>Time Management Fundamentals</li><li>Business Etiquette for the Modern Workplace</li><li>Communication within Teams</li><li>Microsoft Teams, Outlook and Excel</li></ul></div>
+    <div><div class="k">Courses</div><h3>Customer Service</h3><ul><li>Managing Customer Expectations</li><li>Handling Abusive Customers</li><li>Writing Customer Service Emails</li><li>Developing a Service Mindset</li></ul></div>
+    <div><div class="k">Learning path</div><h3>Advance Your Skills in Graphic Design</h3><ul><li>Design Foundations and Typography</li><li>Layout and Composition</li><li>Color for Design and Art</li><li>Creating Inclusive Content</li></ul></div>
+  </div>
+</div></section>
+
+<section class="contact band" id="contact">
+  <div class="glow g4"></div>
+  <div class="wrap"><div class="box">
+    <h2>Ready to hand off your to-do list?</h2>
+    <p>Send me a short note about what you need and I'll reply with my availability and a quote.</p>
+    <a class="btn p" href="mailto:resiegomez.freelance@gmail.com">Email me →</a>
+    <div class="cl">
+      <a href="mailto:resiegomez.freelance@gmail.com"><small>Email</small><strong>resiegomez.freelance@gmail.com</strong></a>
+      <a href="https://www.linkedin.com/in/resie-gomez-a65a84137/"><small>LinkedIn</small><strong>Resie Gomez</strong></a>
+      <div><small>Phone</small><strong>+355 68 589 9701</strong></div>
+    </div>
+  </div></div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 Resie Gomez</span><span>Freelance virtual assistant</span></div></footer>
+</body>
+</html>
