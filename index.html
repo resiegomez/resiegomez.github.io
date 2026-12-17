@@ -107,6 +107,18 @@ nav a.cta{background:var(--grad);color:#2a0f05;font-weight:700;padding:10px 20px
 .star{display:flex;gap:16px;align-items:center;margin-top:22px;padding:22px 26px;border-radius:22px;background:var(--grad);color:#2a0f05}
 .star svg{width:44px;height:44px;flex:none}
 .star b{display:block;font:800 20px "Plus Jakarta Sans",sans-serif}
+.rev{background:var(--bg2);overflow:hidden}
+.rv{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.q{grid-column:span 2;position:relative;border:1px solid var(--line);background:var(--bg);border-radius:24px;padding:28px 26px 24px;display:flex;flex-direction:column;gap:18px}
+.q.big{grid-column:span 3}
+@media(max-width:900px){.q,.q.big{grid-column:span 6}}
+.q::before{content:"\201C";position:absolute;top:6px;right:22px;font:800 80px/1 "Plus Jakarta Sans",sans-serif;color:var(--sage);opacity:.35}
+.q p{font:700 clamp(19px,2vw,23px)/1.3 "Plus Jakarta Sans",sans-serif;margin:0;color:var(--ink);padding-right:40px}
+.q.big p{font-size:clamp(22px,2.4vw,28px)}
+.who{display:flex;align-items:center;gap:12px;margin-top:auto}
+.who img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid var(--peach)}
+.who span{font-size:14px;color:var(--soft)}
+.rsrc{margin-top:18px;font-size:13px;color:var(--soft)}
 .about .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:center}
 @media(max-width:880px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
 .frame{position:relative;max-width:340px;width:100%;aspect-ratio:3/4.4;justify-self:center;border-radius:30px;background:radial-gradient(circle at 35% 25%,#ffe2cf,#ffa577 50%,#e04e28);display:grid;place-items:center;box-shadow:0 40px 100px -30px rgba(255,106,61,.6)}
@@ -145,7 +157,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
 <header><div class="wrap">
   <a class="logo" href="#top"><i>RG</i>Resie Gomez</a>
-  <nav aria-label="Main"><a href="#services">Services</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#training">Training</a><a class="cta" href="#contact">Let's talk</a></nav>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#experience">Experience</a><a href="#reviews">Reviews</a><a href="#about">About</a><a href="#training">Training</a><a class="cta" href="#contact">Let's talk</a></nav>
 </div></header>
 
 <section class="hero band" id="top">
@@ -223,6 +235,20 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
       <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M22 3l5.6 11.8 12.9 1.6-9.5 8.9 2.5 12.8L22 31.8 10.5 38.1l2.5-12.8-9.5-8.9 12.9-1.6Z" fill="#2a0f05"/></svg>
       <div><b>Top Customer Success Engineer</b>Consistently recognised by my team for service excellence.</div>
     </div>
+  </div>
+</section>
+
+<section class="rev band" id="reviews">
+  <div class="wrap">
+    <div class="head"><div><span class="kick">Client feedback</span><h2>What clients say</h2></div><p>Real messages from the people I support.</p></div>
+    <div class="rv">
+      <div class="q big"><p>You know you're awesome, right?</p><div class="who"><img src="reviews/c1.jpg" alt="Client photo"><span>Client</span></div></div>
+      <div class="q big"><p>Thank you, Resie. You are amazing.</p><div class="who"><img src="reviews/c2.jpg" alt="Client photo"><span>Client</span></div></div>
+      <div class="q"><p>Thanks for all the help!</p><div class="who"><img src="reviews/c5.jpg" alt="Client photo"><span>Client</span></div></div>
+      <div class="q"><p>I thank you for your support.</p><div class="who"><img src="reviews/c3.jpg" alt="Client photo"><span>Client</span></div></div>
+      <div class="q"><p>Thank you! This has been a very active week for me…</p><div class="who"><img src="reviews/c4.jpg" alt="Client photo"><span>Client</span></div></div>
+    </div>
+    <div class="rsrc">From client chat messages. Names hidden for privacy.</div>
   </div>
 </section>
 
